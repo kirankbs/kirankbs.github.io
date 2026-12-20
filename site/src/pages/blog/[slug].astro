@@ -19,7 +19,12 @@ const related = allPosts
   .slice(0, 3);
 ---
 
-<BaseLayout title={`${post.data.title} | Kiran Kumar`} description={post.data.excerpt}>
+<BaseLayout
+  title={`${post.data.title} | Kiran Kumar`}
+  description={post.data.excerpt}
+  ogImage={post.data.heroImage}
+  ogType="article"
+>
   <ReadingProgress />
 
   <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
